@@ -76,7 +76,7 @@ document.addEventListener('DOMContentLoaded', () => {
             const course = document.getElementById('class').value;
 
             // Note: Replace this with the actual email address of the tuition center
-            const centerEmail = "successcentre@example.com";
+            const centerEmail = "admin@festiveradar.com";
 
             // Construct email subject and body
             const subject = encodeURIComponent(`New Admission Inquiry from ${name}`);
